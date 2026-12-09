@@ -87,7 +87,7 @@ outputs:
     description: "Output from scanning (from spotter scan CLI command)."
 runs:
   using: "docker"
-  image: "docker://ghcr.io/xlab-steampunk/spotter-action:6.2.0"
+  image: "docker://ghcr.io/xlab-steampunk/spotter-action:6.3.0"
   args:
     - ${{ inputs.endpoint }}
     - ${{ inputs.api_token }}
